@@ -38,7 +38,7 @@ function ProgressoPage() {
   const [period, setPeriod] = useState<Period>("Semana");
   const d = periods[period];
   const max = Math.max(...d.values, 1);
-  const total = d.values.reduce((a, b) => a + b, 0);
+  const total = (d.values as readonly number[]).reduce((a, b) => a + b, 0);
   return (
     <AppShell>
       <PageHeader title="Progresso" back />
