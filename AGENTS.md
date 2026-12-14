@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Mobile-first screens wrap in `src/components/fit/AppShell.tsx` (max-w-md column + bottom nav) — keeps the phone-app look from the reference image consistent.
+- Sample exercise data lives in `src/lib/fit-data.ts` until a database exists — single place to swap for real data.
